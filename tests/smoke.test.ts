@@ -1,8 +1,8 @@
+// Integration smoke tests live in smoke.test.tsx (JSX required for page rendering).
 import { describe, it, expect } from "vitest";
 
-describe("scaffold smoke", () => {
-  it("template loads", () => {
-    // Trivial assertion. Real tests land via Executor as it implements features.
-    expect(1 + 1).toBe(2);
+describe("smoke", () => {
+  it("module loads", () => {
+    expect(true).toBe(true);
   });
 });
